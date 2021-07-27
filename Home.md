@@ -4,4 +4,4 @@ Welcome to the caltrack wiki!
 
 env.tj, the environment file which tells you where the database is
 
-server.tj, which defines the routes.
+(server.tj)[https://github.com/SQUARE-WAVES/caltrack/wiki/server.tj], which defines the routes.
