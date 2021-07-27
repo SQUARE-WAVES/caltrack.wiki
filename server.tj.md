@@ -1,3 +1,5 @@
+this file defines the routes, it basically maps routes to generic handlers. This is done in a way to allow basic CRUD requests to be added without new js files, yet still have more complex transactions be done with custom code.
+
 ```
 <server>{
   "port":8420,
