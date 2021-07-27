@@ -1,3 +1,5 @@
+here is the database connection, this is what I use for testing on my local host.
+
 ```
 {
   "db_pool":<pg_pool>{
